@@ -29,7 +29,7 @@ Hi, I'm **SHREYASH**.
 
 ## `~/` toolbox
 
-<img src="https://skillicons.dev/icons?i=cpp,js,ts,react,nextjs,nodejs,tailwind,postgres,mongodb,jwt,oauth,git,github,vscode,html,css&perline=11" alt="tech stack">
+<img src="https://skillicons.dev/icons?i=cpp,tailwind,linux,git,github,vscode,html,css&perline=11" alt="tech stack">
 
 <h2 align="center">🔥 LeetCode Stats</h2>
 
