@@ -9,11 +9,28 @@
 </a>
 
 <br>
-<a href="https://linkedin.com/in/gargibhardwaj24"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://linkedin.com/in/shreyash-katiyar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:shreyashkatiyar2020@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://leetcode.com/u/tetraninja1"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
 
 </div>
+
+---
+
+## `~/` whoami
+
+```console
+$ cat about.txt
+```
+
+Hi, I'm **SHREYASH**.
+
+- Fun fact: **I started coding for the experience because I wanted to build things.**
+
+## `~/` toolbox
+
+<img src="https://skillicons.dev/icons?i=cpp,js,ts,react,nextjs,nodejs,tailwind,postgres,mongodb,jwt,oauth,git,github,vscode,html,css&perline=11" alt="tech stack">
+
 <h2 align="center">🔥 LeetCode Stats</h2>
 
 <p align="center">
